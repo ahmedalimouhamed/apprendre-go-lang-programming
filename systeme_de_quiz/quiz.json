@@ -1,0 +1,25 @@
+{
+  "titre": "Culture Générale",
+  "questions": [
+    {
+      "question": "Quelle est la capitale de la france ? ",
+      "options": [
+        "Lindres",
+        "Berlin",
+        "Paris",
+        "Madrid"
+      ],
+      "response": 2
+    },
+    {
+      "question": "Combien de continens y a-t-il sur la terre ? ",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "response": 2
+    }
+  ]
+}
